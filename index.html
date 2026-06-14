@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Griya Purnama Indah - Perumahan Idaman</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background Shapes -->
+  <div class="bg-shapes">
+    <div class="bg-shape"></div>
+    <div class="bg-shape"></div>
+    <div class="bg-shape"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <img src="img/logo.svg" alt="Griya Purnama Indah">
+        <span>Griya<span class="logo-highlight">Purnama</span></span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Beranda</a></li>
+        <li><a href="#about" class="nav-link">Tentang</a></li>
+        <li><a href="#properties" class="nav-link">Unit</a></li>
+        <li><a href="#gallery" class="nav-link">Galeri</a></li>
+        <li><a href="#facilities" class="nav-link">Fasilitas</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimoni</a></li>
+        <li><a href="#booking" class="nav-link">Booking</a></li>
+        <li><a href="#contact" class="nav-link">Kontak</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+          <i class="fas fa-sun"></i>
+        </button>
+        <div class="nav-toggle" id="navToggle">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="container hero-content">
+      <span class="hero-badge">Perumahan Premium 2026</span>
+      <h1 class="reveal-text">Temukan Rumah <span class="gradient-text">Impian</span> Anda</h1>
+      <p class="hero-subtitle">Hunian modern dengan lingkungan asri, fasilitas lengkap, dan lokasi strategis di pusat kota.</p>
+      <div class="hero-buttons">
+        <a href="#properties" class="btn btn-primary pulse">Lihat Unit</a>
+        <a href="#gallery" class="btn btn-outline-light">Virtual Tour</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="hero-stat-num">250+</span>
+          <span class="hero-stat-label">Unit Terjual</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">98%</span>
+          <span class="hero-stat-label">Kepuasan</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">15+</span>
+          <span class="hero-stat-label">Tahun</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Tentang Kami</span>
+        <h2>Mengapa Memilih <span class="gradient-text">Griya Purnama Indah</span>?</h2>
+        <p>Kami menghadirkan perumahan berkualitas dengan konsep modern dan ramah lingkungan sejak 2011.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-image reveal-left">
+          <div class="about-img-wrapper">
+            <img src="img/house-1.jpg" alt="Tentang Griya Purnama Indah">
+            <div class="about-exp-badge">
+              <span class="about-exp-num">15</span>
+              <span>Tahun<br>Pengalaman</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <div class="about-features">
+            <div class="about-feature reveal" data-reveal-delay="2">
+              <div class="about-feature-icon"><i class="fas fa-home"></i></div>
+              <div>
+                <h4>Desain Modern</h4>
+                <p>Arsitektur kekinian dengan konsep open space yang fungsional.</p>
+              </div>
+            </div>
+            <div class="about-feature reveal" data-reveal-delay="4">
+              <div class="about-feature-icon"><i class="fas fa-leaf"></i></div>
+              <div>
+                <h4>Lingkungan Asri</h4>
+                <p>Dikelilingi taman hijau dan area terbuka untuk keluarga.</p>
+              </div>
+            </div>
+            <div class="about-feature reveal" data-reveal-delay="6">
+              <div class="about-feature-icon"><i class="fas fa-shield-alt"></i></div>
+              <div>
+                <h4>Keamanan Terjamin</h4>
+                <p>Sistem keamanan terintegrasi 24 jam dengan CCTV.</p>
+              </div>
+            </div>
+          </div>
+          <div class="stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="250">0</span>
+              <span class="stat-label">Unit Terjual</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="15">0</span>
+              <span class="stat-label">Tahun</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="98">0</span>
+              <span class="stat-label">% Puas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Properties -->
+  <section class="section section-dark" id="properties">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Tipe Unit</span>
+        <h2>Pilih Hunian <span class="gradient-text">Impian</span> Anda</h2>
+        <p>Tersedia 3 tipe unit yang dapat disesuaikan dengan kebutuhan dan budget Anda.</p>
+      </div>
+      <div class="property-grid">
+        <div class="property-card reveal" data-tilt data-reveal-delay="0">
+          <div class="property-img">
+            <img src="img/house-1.jpg" alt="Tipe Modern">
+            <span class="property-badge">Best Seller</span>
+          </div>
+          <div class="property-info">
+            <h3>Tipe Modern</h3>
+            <div class="property-price-row">
+              <p class="property-price">Rp 450 Juta</p>
+              <span class="property-emi">Mulai Rp 3,2jt/bln</span>
+            </div>
+            <ul class="property-specs">
+              <li><i class="fas fa-ruler-combined"></i> 6 x 10 m</li>
+              <li><i class="fas fa-bed"></i> 3 KT</li>
+              <li><i class="fas fa-bath"></i> 2 KM</li>
+              <li><i class="fas fa-car"></i> 1 Mobil</li>
+            </ul>
+            <p class="property-desc">Desain minimalis modern dengan taman depan belakang.</p>
+            <div class="property-actions">
+              <a href="#" class="btn btn-primary btn-sm detail-btn" data-unit="Modern">Detail</a>
+              <button class="btn btn-outline btn-sm kpr-btn" data-price="450000000">Simulasi KPR</button>
+            </div>
+          </div>
+        </div>
+        <div class="property-card reveal" data-tilt data-reveal-delay="2">
+          <div class="property-img">
+            <img src="img/house-2.jpg" alt="Tipe Klasik">
+          </div>
+          <div class="property-info">
+            <h3>Tipe Klasik</h3>
+            <div class="property-price-row">
+              <p class="property-price">Rp 380 Juta</p>
+              <span class="property-emi">Mulai Rp 2,7jt/bln</span>
+            </div>
+            <ul class="property-specs">
+              <li><i class="fas fa-ruler-combined"></i> 5 x 8 m</li>
+              <li><i class="fas fa-bed"></i> 2 KT</li>
+              <li><i class="fas fa-bath"></i> 1 KM</li>
+              <li><i class="fas fa-car"></i> 1 Mobil</li>
+            </ul>
+            <p class="property-desc">Hunian hangat dengan sentuhan klasik yang elegan.</p>
+            <div class="property-actions">
+              <a href="#" class="btn btn-primary btn-sm detail-btn" data-unit="Klasik">Detail</a>
+              <button class="btn btn-outline btn-sm kpr-btn" data-price="380000000">Simulasi KPR</button>
+            </div>
+          </div>
+        </div>
+        <div class="property-card reveal" data-tilt data-reveal-delay="4">
+          <div class="property-img">
+            <img src="img/house-3.jpg" alt="Tipe Luxury">
+            <span class="property-badge property-badge-gold">Premium</span>
+          </div>
+          <div class="property-info">
+            <h3>Tipe Luxury</h3>
+            <div class="property-price-row">
+              <p class="property-price">Rp 650 Juta</p>
+              <span class="property-emi">Mulai Rp 4,6jt/bln</span>
+            </div>
+            <ul class="property-specs">
+              <li><i class="fas fa-ruler-combined"></i> 8 x 12 m</li>
+              <li><i class="fas fa-bed"></i> 4 KT</li>
+              <li><i class="fas fa-bath"></i> 3 KM</li>
+              <li><i class="fas fa-car"></i> 2 Mobil</li>
+            </ul>
+            <p class="property-desc">Unit eksklusif dengan kolam renang pribadi & taman luas.</p>
+            <div class="property-actions">
+              <a href="#" class="btn btn-primary btn-sm detail-btn" data-unit="Luxury">Detail</a>
+              <button class="btn btn-outline btn-sm kpr-btn" data-price="650000000">Simulasi KPR</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KPR Calculator Modal -->
+  <div class="modal-overlay" id="kprModal">
+    <div class="modal">
+      <button class="modal-close" id="kprModalClose"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <h3>Simulasi KPR</h3>
+        <p>Hitung perkiraan cicilan bulanan Anda</p>
+      </div>
+      <div class="modal-body">
+        <div class="kpr-form">
+          <div class="form-group">
+            <label>Harga Rumah</label>
+            <div class="input-group">
+              <span class="input-prefix">Rp</span>
+              <input type="text" id="kprPrice" value="450.000.000">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Uang Muka (DP)</label>
+            <div class="input-range-group">
+              <input type="range" id="kprDpRange" min="10" max="50" value="20">
+              <span class="range-value" id="kprDpLabel">20%</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Tenor (Tahun)</label>
+            <div class="input-range-group">
+              <input type="range" id="kprTenorRange" min="5" max="30" value="15">
+              <span class="range-value" id="kprTenorLabel">15 Thn</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Suku Bunga</label>
+            <div class="input-range-group">
+              <input type="range" id="kprBungaRange" min="4" max="15" value="8" step="0.5">
+              <span class="range-value" id="kprBungaLabel">8%</span>
+            </div>
+          </div>
+        </div>
+        <div class="kpr-result">
+          <div class="kpr-result-card">
+            <span class="kpr-result-label">Cicilan Per Bulan</span>
+            <span class="kpr-result-value" id="kprMonthly">Rp 3.440.000</span>
+          </div>
+          <div class="kpr-result-details">
+            <div>
+              <span class="kpr-detail-label">Total Pinjaman</span>
+              <span class="kpr-detail-value" id="kprLoanTotal">Rp 360.000.000</span>
+            </div>
+            <div>
+              <span class="kpr-detail-label">Total Bunga</span>
+              <span class="kpr-detail-value" id="kprTotalInterest">Rp 259.200.000</span>
+            </div>
+            <div>
+              <span class="kpr-detail-label">Total Pembayaran</span>
+              <span class="kpr-detail-value" id="kprTotalPayment">Rp 619.200.000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Detail Modal -->
+  <div class="modal-overlay" id="detailModal">
+    <div class="modal modal-lg">
+      <button class="modal-close" id="detailModalClose"><i class="fas fa-times"></i></button>
+      <div class="detail-modal-body" id="detailModalBody">
+        <!-- Dynamic content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Booking Confirmation Modal -->
+  <div class="modal-overlay" id="bookingConfirmModal">
+    <div class="modal modal-sm">
+      <button class="modal-close" id="bookingConfirmClose"><i class="fas fa-times"></i></button>
+      <div class="modal-header text-center">
+        <div class="confirm-icon"><i class="fas fa-check-circle"></i></div>
+        <h3>Booking Berhasil!</h3>
+        <p>Kami akan menghubungi Anda segera.</p>
+      </div>
+      <div class="modal-body">
+        <div class="booking-detail-card" id="bookingDetailCard">
+          <!-- Dynamic content -->
+        </div>
+        <button class="btn btn-primary btn-block" id="bookingCloseBtn">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Booking List Modal -->
+  <div class="modal-overlay" id="bookingListModal">
+    <div class="modal modal-lg">
+      <button class="modal-close" id="bookingListClose"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <h3>Daftar Booking Saya</h3>
+        <p>Riwayat jadwal kunjungan Anda.</p>
+      </div>
+      <div class="modal-body" id="bookingListBody">
+        <!-- Dynamic content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Galeri</span>
+        <h2>Lihat <span class="gradient-text">Koleksi</span> Kami</h2>
+        <p>Jelajahi berbagai sudut perumahan melalui galeri berikut.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" data-index="0" data-reveal-delay="0">
+          <img src="img/gallery-1.jpg" alt="Gallery 1">
+          <div class="gallery-overlay">
+            <i class="fas fa-search-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-index="1" data-reveal-delay="1">
+          <img src="img/gallery-2.jpg" alt="Gallery 2">
+          <div class="gallery-overlay">
+            <i class="fas fa-search-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-index="2" data-reveal-delay="2">
+          <img src="img/gallery-3.jpg" alt="Gallery 3">
+          <div class="gallery-overlay">
+            <i class="fas fa-search-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-index="3" data-reveal-delay="3">
+          <img src="img/gallery-4.jpg" alt="Gallery 4">
+          <div class="gallery-overlay">
+            <i class="fas fa-search-plus"></i>
+          </div>
+        </div>
+        <div class="gallery-item gallery-video reveal" id="videoTourBtn" data-reveal-delay="4">
+          <img src="img/gallery-1.jpg" alt="Video Tour">
+          <div class="gallery-overlay video-overlay">
+            <div class="video-play-btn"><i class="fas fa-play"></i></div>
+            <span class="video-label">Video Tour</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close"><i class="fas fa-times"></i></button>
+    <button class="lightbox-nav lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+    <img src="" alt="" class="lightbox-img" id="lightboxImg">
+    <button class="lightbox-nav lightbox-next"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <!-- Video Modal -->
+  <div class="video-modal" id="videoModal">
+    <button class="video-modal-close" id="videoModalClose"><i class="fas fa-times"></i></button>
+    <div class="video-modal-content">
+      <div class="video-wrapper" id="videoWrapper">
+        <video id="videoPlayer" controls playsinline>
+          <source src="img/video-tour.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <!-- Facilities -->
+  <section class="section section-dark" id="facilities">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Fasilitas</span>
+        <h2>Fasilitas <span class="gradient-text">Lengkap</span></h2>
+        <p>Nikmati berbagai fasilitas premium untuk kenyamanan keluarga Anda.</p>
+      </div>
+      <div class="facilities-grid">
+        <div class="facility-card reveal" data-reveal-delay="0">
+          <div class="facility-icon-wrap"><i class="fas fa-swimmer"></i></div>
+          <h3>Kolam Renang</h3>
+          <p>Kolam renang dewasa dan anak-anak yang bersih dan terawat.</p>
+        </div>
+        <div class="facility-card reveal" data-reveal-delay="1">
+          <div class="facility-icon-wrap"><i class="fas fa-tree"></i></div>
+          <h3>Taman Hijau</h3>
+          <p>Taman bermain anak dan jogging track yang rindang.</p>
+        </div>
+        <div class="facility-card reveal" data-reveal-delay="2">
+          <div class="facility-icon-wrap"><i class="fas fa-shield-alt"></i></div>
+          <h3>Keamanan 24 Jam</h3>
+          <p>Sistem keamanan dengan CCTV dan petugas security.</p>
+        </div>
+        <div class="facility-card reveal" data-reveal-delay="3">
+          <div class="facility-icon-wrap"><i class="fas fa-mosque"></i></div>
+          <h3>Mushola</h3>
+          <p>Tempat ibadah yang nyaman dan representatif.</p>
+        </div>
+        <div class="facility-card reveal" data-reveal-delay="4">
+          <div class="facility-icon-wrap"><i class="fas fa-parking"></i></div>
+          <h3>Area Parkir</h3>
+          <p>Parkir luas untuk tamu dan penghuni.</p>
+        </div>
+        <div class="facility-card reveal" data-reveal-delay="5">
+          <div class="facility-icon-wrap"><i class="fas fa-dumbbell"></i></div>
+          <h3>Fitness Center</h3>
+          <p>Pusat kebugaran dengan peralatan modern.</p>
+        </div>
+        <div class="facility-card reveal" data-reveal-delay="6">
+          <div class="facility-icon-wrap"><i class="fas fa-store"></i></div>
+          <h3>Mini Market</h3>
+          <p>Toko kebutuhan sehari-hari dalam kompleks.</p>
+        </div>
+        <div class="facility-card reveal" data-reveal-delay="7">
+          <div class="facility-icon-wrap"><i class="fas fa-child"></i></div>
+          <h3>Playground</h3>
+          <p>Tempat bermain anak yang aman dan menyenangkan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Testimoni</span>
+        <h2>Apa Kata <span class="gradient-text">Mereka</span>?</h2>
+        <p>Pengalaman nyata dari penghuni Griya Purnama Indah.</p>
+      </div>
+      <div class="testimonial-carousel reveal-scale">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Lingkungannya sangat asri dan nyaman. Akses ke kota juga mudah. Saya sangat puas tinggal di sini!"</p>
+            <div class="testimonial-user">
+              <img src="img/testimonial-1.jpg" alt="User">
+              <div>
+                <h4>Budi Santoso</h4>
+                <span>Penghuni Tipe Modern</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Keamanan 24 jam bikin tenang. Fasilitas lengkap, ada kolam renang dan gym. Recommended!"</p>
+            <div class="testimonial-user">
+              <img src="img/testimonial-2.jpg" alt="User">
+              <div>
+                <h4>Siti Rahmawati</h4>
+                <span>Penghuni Tipe Klasik</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Tipe Luxury luar biasa! Kolam renang pribadi dan taman luas. Bangga jadi bagian Griya Purnama Indah."</p>
+            <div class="testimonial-user">
+              <img src="img/testimonial-3.jpg" alt="User">
+              <div>
+                <h4>Andi Prasetyo</h4>
+                <span>Penghuni Tipe Luxury</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-controls">
+          <button class="testimonial-dot active" data-index="0"></button>
+          <button class="testimonial-dot" data-index="1"></button>
+          <button class="testimonial-dot" data-index="2"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking / Appointment -->
+  <section class="section section-dark" id="booking">
+    <div class="container">
+      <div class="booking-wrap reveal">
+        <div class="booking-content reveal-left">
+          <span class="section-tag">Jadwalkan Kunjungan</span>
+          <h2>Siap <span class="gradient-text">Survey</span> Lokasi?</h2>
+          <p>Kami siap menyambut Anda untuk melihat langsung keindahan perumahan Griya Purnama Indah. Jadwalkan kunjungan sekarang!</p>
+          <ul class="booking-benefits">
+            <li><i class="fas fa-check-circle"></i> Gratis konsultasi properti</li>
+            <li><i class="fas fa-check-circle"></i> Tour keliling perumahan</li>
+            <li><i class="fas fa-check-circle"></i> Doorprize menarik</li>
+          </ul>
+        </div>
+        <form class="booking-form reveal-right" id="bookingForm">
+          <h3>Jadwalkan Sekarang</h3>
+          <div class="booking-form-row">
+            <input type="text" id="bookingName" placeholder="Nama Lengkap" required>
+            <input type="tel" id="bookingPhone" placeholder="No. Telepon" required>
+          </div>
+          <div class="booking-form-row">
+            <input type="email" id="bookingEmail" placeholder="Email">
+            <select id="bookingUnit" required>
+              <option value="">Pilih Unit</option>
+              <option value="Tipe Modern">Tipe Modern</option>
+              <option value="Tipe Klasik">Tipe Klasik</option>
+              <option value="Tipe Luxury">Tipe Luxury</option>
+            </select>
+          </div>
+          <input type="date" id="bookingDate" required min="2026-06-14">
+          <div class="booking-form-row">
+            <select id="bookingTime">
+              <option value="08:00 - 10:00">08:00 - 10:00</option>
+              <option value="10:00 - 12:00" selected>10:00 - 12:00</option>
+              <option value="13:00 - 15:00">13:00 - 15:00</option>
+              <option value="15:00 - 17:00">15:00 - 17:00</option>
+            </select>
+            <input type="number" id="bookingVisitors" placeholder="Jumlah Orang" min="1" max="10" value="2">
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Jadwalkan Kunjungan</button>
+          <button type="button" class="btn btn-outline btn-block btn-sm" id="viewBookingsBtn" style="margin-top:8px">
+            <i class="fas fa-list"></i> Lihat Booking Saya
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Kontak</span>
+        <h2>Hubungi <span class="gradient-text">Kami</span></h2>
+        <p>Silakan hubungi kami untuk informasi lebih lanjut atau kunjungi langsung lokasi perumahan.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-item reveal" data-reveal-delay="0">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Alamat</h4>
+              <p>Jl. Raya Cimahi No. 45, Kel. Citeureup, Kec. Cimahi Utara, Kota Cimahi, Jawa Barat 40512</p>
+            </div>
+          </div>
+          <div class="contact-item reveal" data-reveal-delay="1">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4>Telepon</h4>
+              <p><a href="tel:02212345678">(022) 1234-5678</a></p>
+            </div>
+          </div>
+          <div class="contact-item reveal" data-reveal-delay="2">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <h4>WhatsApp</h4>
+              <p><a href="https://wa.me/6281223456789" target="_blank">0812-2345-6789</a></p>
+            </div>
+          </div>
+          <div class="contact-item reveal" data-reveal-delay="3">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:info@griyapurnama.id">info@griyapurnama.id</a></p>
+            </div>
+          </div>
+          <div class="contact-item reveal" data-reveal-delay="4">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Jam Operasional</h4>
+              <p>Senin - Sabtu: 08.00 - 17.00 WIB<br>Minggu & Libur Nasional: Tutup</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right reveal-right">
+          <form class="contact-form" id="contactForm">
+            <h3>Kirim Pesan</h3>
+            <div class="form-row">
+              <input type="text" placeholder="Nama Lengkap" required>
+              <input type="email" placeholder="Email" required>
+            </div>
+            <div class="form-row">
+              <input type="tel" placeholder="No. Telepon">
+              <input type="text" placeholder="Subjek">
+            </div>
+            <textarea rows="4" placeholder="Pesan..." required></textarea>
+            <button type="submit" class="btn btn-primary">Kirim Pesan <i class="fas fa-paper-plane"></i></button>
+          </form>
+          <div class="contact-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126910.90822049498!2d107.48684625!3d-6.872678!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e7b6c1e5e6a9%3A0x2e68e7b6c1e5e6a9!2sCimahi%2C%20Kota%20Cimahi%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="img/logo.svg" alt="Griya Purnama Indah">
+          <p>Griya Purnama Indah menghadirkan hunian impian dengan kualitas terbaik untuk keluarga Indonesia sejak 2011.</p>
+          <div class="footer-accounts">
+            <a href="https://facebook.com/griyapurnama" target="_blank"><i class="fab fa-facebook-f"></i> facebook.com/griyapurnama</a>
+            <a href="https://instagram.com/griyapurnama" target="_blank"><i class="fab fa-instagram"></i> @griyapurnama</a>
+            <a href="https://twitter.com/griyapurnama" target="_blank"><i class="fab fa-twitter"></i> @griyapurnama</a>
+            <a href="https://youtube.com/@griyapurnamaindah" target="_blank"><i class="fab fa-youtube"></i> Griya Purnama Indah</a>
+          </div>
+
+        </div>
+        <div class="footer-links">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#properties">Unit</a></li>
+            <li><a href="#gallery">Galeri</a></li>
+            <li><a href="#testimonials">Testimoni</a></li>
+            <li><a href="#booking">Booking</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Unit</h4>
+          <ul>
+            <li><a href="#">Tipe Modern</a></li>
+            <li><a href="#">Tipe Klasik</a></li>
+            <li><a href="#">Tipe Luxury</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Jam Kerja</h4>
+          <ul class="footer-hours">
+            <li><span>Senin - Jumat</span><span>08:00 - 17:00</span></li>
+            <li><span>Sabtu</span><span>08:00 - 14:00</span></li>
+            <li><span>Minggu</span><span>Libur</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Griya Purnama Indah. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- Chatbot -->
+  <div class="chatbot" id="chatbot">
+    <div class="chatbot-btn" id="chatbotBtn">
+      <i class="fas fa-comment-dots"></i>
+      <i class="fas fa-times"></i>
+    </div>
+    <div class="chatbot-box" id="chatbotBox">
+      <div class="chatbot-header">
+        <img src="img/logo.svg" alt="Griya Purnama Indah">
+        <div class="footer-brand">
+          <h4>Griya Purnama Indah</h4>
+          <span class="chatbot-status"><span class="status-dot"></span> Online</span>
+        </div>
+      </div>
+      <div class="chatbot-msg" id="chatbotMsg">
+        <div class="msg bot">
+          <p>Halo! Selamat datang di <strong>Griya Purnama Indah</strong>.</p>
+          <p>Saya bisa bantu info tentang unit, harga, fasilitas, dan lainnya. Ada yang bisa saya bantu?</p>
+        </div>
+      </div>
+      <div class="chatbot-input">
+        <input type="text" id="chatbotInput" placeholder="Ketik pesan...">
+        <button id="chatbotSend"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
